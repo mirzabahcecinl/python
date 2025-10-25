@@ -1,0 +1,13 @@
+x= float(input("notunuzu giriniz:"))
+if x >= 90:
+	print("Tebrikler AA aldiniz")
+elif x >= 85:
+	print("Tebrikler BA aldiniz")
+elif x >= 80:
+	print("Tebrikler BB aldiniz")
+elif x >= 75:
+	print("Tebrikler CB aldiniz")
+elif x >= 70:
+	print("Tebrikler CC aldiniz")
+else:
+	print("Maalesef kaldiniz")
