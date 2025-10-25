@@ -11,3 +11,60 @@ elif x >= 70:
 	print("Tebrikler CC aldiniz")
 else:
 	print("Maalesef kaldiniz")
+
+#----------------*****-----------------
+
+isim = "Ahmet"
+soyisim = 'Yılmaz'
+cumle = "Merhaba, dünya!"
+tam_isim = isim + " " + soyisim   # "Ahmet Yılmaz"
+print(tam_isim)
+uzunluk = len(tam_isim)  # 12
+print(uzunluk)
+
+metin = "Merhaba, dünya!"
+buyuk_harfli = metin.upper()
+print(buyuk_harfli)  # "MERHABA, DÜNYA!"
+
+
+metin = "merhaba, dünya!"
+bas_harf_buyuk = metin.capitalize()
+print(bas_harf_buyuk)  # "Merhaba, dünya!"
+
+metin = "merhaba, dünya!"
+bas_harf_buyuk_kelime = metin.title()
+print(bas_harf_buyuk_kelime)  # "Merhaba, Dünya!"
+
+metin = "   Merhaba, dünya!   "
+temiz_metin = metin.strip
+print(temiz_metin)  # "Merhaba, dünya!"
+
+metin = "Merhaba,dünya,nasılsınız?"
+kelimeler = metin.split(",")
+print(kelimeler)  # ['Merhaba', 'dünya', 'nasılsınız?']
+
+metin = "Merhaba, dünya!"
+yeni_metin = metin.replace("Merhaba", "Selam")
+print(yeni_metin)  # "Selam, dünya!"
+
+metin = "Merhaba, dünya!"
+konum = metin.find("dünya")
+print(konum)  # 9
+
+yeni_metin = "benim adim mirza"
+son = yeni_metin.upper()
+print(son)
+print(son[-4:-1])
+print(son[-1])
+print(son[0:3])
+
+liste = [1,2,3,4,5,6,7,8,9]
+print(liste)
+
+ print(*range(0,10,2))
+
+ a = [1, 2, 3]
+ b = [4, 5, 6]
+
+ birlesik = [*a, *b]
+ print(birlesik)
